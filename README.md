@@ -12,6 +12,8 @@ Code that accompanies the **WhiskerBrief "AI in Drug Discovery"** video course. 
 | 6 | AI in Drug Discovery 6: QSAR, Potency Scores and Honest Evaluation (video coming soon) | [`part-06-qsar-evaluation`](part-06-qsar-evaluation) | – |
 | 7 | AI in Drug Discovery 7: Train and Validate EGFR QSAR Models in Python (video coming soon) | [`part-07-qsar-python`](part-07-qsar-python) | – |
 | 8 | AI in Drug Discovery 8: Virtual Screening and Chemical Diversity in Python (video coming soon) | [`part-08-virtual-screening`](part-08-virtual-screening) | – |
+| 9 | AI in Drug Discovery 9: Cell Painting and Morphological Profiling (video coming soon) | [`part-09-cell-painting`](part-09-cell-painting) | – |
+| 10 | AI in Drug Discovery 10: Mechanism of Action Profiling with Cell Painting (video coming soon) | [`part-10-cell-painting-moa`](part-10-cell-painting-moa) | – |
 
 ## Layout
 

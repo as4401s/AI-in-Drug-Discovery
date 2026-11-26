@@ -1,0 +1,267 @@
+{
+  "scope": "Synthetic arithmetic examples. The treated rows are not experimental compounds.",
+  "image_features": {
+    "image": [
+      [
+        0,
+        2,
+        4,
+        0
+      ],
+      [
+        0,
+        4,
+        8,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ]
+    ],
+    "mask": [
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "inside": [
+      2,
+      4,
+      4,
+      8,
+      2
+    ],
+    "area_pixels": 5,
+    "mean_intensity": 4.0,
+    "banded": [
+      2,
+      2,
+      8,
+      8
+    ],
+    "alternating": [
+      2,
+      8,
+      2,
+      8
+    ],
+    "texture_means": [
+      5,
+      5
+    ],
+    "banded_changes": 1,
+    "alternating_changes": 3,
+    "paired_pixels": [
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        4,
+        6,
+        8
+      ]
+    ],
+    "paired_pixel_correlation": 1.0
+  },
+  "well_profile": {
+    "cell_values": [
+      6,
+      8,
+      100
+    ],
+    "median": 8.0,
+    "replicate_values": [
+      7,
+      9,
+      11
+    ],
+    "replicate_median": 9
+  },
+  "plate_normalization": {
+    "plate_a": {
+      "controls": [
+        8.0,
+        10.0,
+        12.0
+      ],
+      "center": 10.0,
+      "absolute_deviations": [
+        2.0,
+        0.0,
+        2.0
+      ],
+      "mad": 2.0,
+      "value": 16,
+      "score": 3.0
+    },
+    "plate_b": {
+      "controls": [
+        18.0,
+        20.0,
+        22.0
+      ],
+      "center": 20.0,
+      "absolute_deviations": [
+        2.0,
+        0.0,
+        2.0
+      ],
+      "mad": 2.0,
+      "value": 26,
+      "score": 3.0
+    },
+    "outlier_control": {
+      "controls": [
+        8.0,
+        10.0,
+        50.0
+      ],
+      "center": 10.0,
+      "absolute_deviations": [
+        2.0,
+        0.0,
+        40.0
+      ],
+      "mad": 2.0,
+      "value": 16,
+      "score": 3.0
+    },
+    "normal_consistent_example": 2.023472278429786
+  },
+  "feature_selection": {
+    "kept": [
+      "area",
+      "texture"
+    ],
+    "removed": {
+      "constant": "constant",
+      "missing": "missing reference values",
+      "area_copy": "correlated with area"
+    },
+    "absolute_correlation_threshold": 0.95
+  },
+  "zca": {
+    "reference": [
+      [
+        1.7320508075688772,
+        1.7320508075688772
+      ],
+      [
+        -1.7320508075688772,
+        -1.7320508075688772
+      ],
+      [
+        1.0,
+        -1.0
+      ],
+      [
+        -1.0,
+        1.0
+      ]
+    ],
+    "mean": [
+      0.0,
+      0.0
+    ],
+    "covariance": [
+      [
+        1.9999999999999998,
+        0.9999999999999998
+      ],
+      [
+        0.9999999999999998,
+        1.9999999999999998
+      ]
+    ],
+    "eigenvalues": [
+      2.9999999999999996,
+      1.0
+    ],
+    "axes": [
+      [
+        0.7071067811865475,
+        0.7071067811865475
+      ],
+      [
+        0.7071067811865475,
+        -0.7071067811865475
+      ]
+    ],
+    "regularization": 0,
+    "whitening_matrix": [
+      [
+        0.7886751345948128,
+        -0.21132486540518702
+      ],
+      [
+        -0.21132486540518702,
+        0.7886751345948128
+      ]
+    ],
+    "whitened_reference": [
+      [
+        0.9999999999999999,
+        0.9999999999999999
+      ],
+      [
+        -0.9999999999999999,
+        -0.9999999999999999
+      ],
+      [
+        0.9999999999999998,
+        -0.9999999999999998
+      ],
+      [
+        -0.9999999999999998,
+        0.9999999999999998
+      ]
+    ],
+    "whitened_covariance": [
+      [
+        0.9999999999999997,
+        1.1102230246251564e-16
+      ],
+      [
+        1.1102230246251564e-16,
+        0.9999999999999997
+      ]
+    ],
+    "treated_input": [
+      2.0,
+      0.0
+    ],
+    "treated_rotated": [
+      1.414213562373095,
+      1.414213562373095
+    ],
+    "treated_scaled": [
+      0.816496580927726,
+      1.414213562373095
+    ],
+    "treated_output": [
+      1.5773502691896255,
+      -0.42264973081037405
+    ]
+  }
+}

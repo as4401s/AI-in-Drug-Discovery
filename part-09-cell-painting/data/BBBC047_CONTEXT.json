@@ -1,0 +1,10 @@
+{
+  "accession": "BBBC047v1",
+  "official_dataset": "https://bbbc.broadinstitute.org/BBBC047",
+  "dataset_paper": "https://doi.org/10.1093/gigascience/giw014",
+  "published_panel": "U2OS negative-control DMSO vehicle and parbendazole-treated example fields",
+  "details_in_lesson": {"cell_line": "U2OS", "acquisition_channels": 5, "figure_scale_bar_micrometers": 20},
+  "image_data_license": "CC BY 3.0, Broad Bioimage Benchmark Collection",
+  "measurement_scope": "Published illustration of assay and contextual controls. The lecture does not calculate experimental features directly from these compressed figure pixels.",
+  "video_8_join": "Separate source, no verified compound or condition match to a Video 8 proposal. For a later match record exact structure and formulation, dose, time, cell line, well and plate, assay version and source."
+}

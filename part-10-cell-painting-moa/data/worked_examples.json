@@ -1,0 +1,171 @@
+{
+  "mad": {
+    "controls": [
+      8,
+      10,
+      12
+    ],
+    "median": 10,
+    "deviations": [
+      2,
+      0,
+      2
+    ],
+    "mad": 2,
+    "treated": 16,
+    "score": 3.0,
+    "scaled_mad": 2.9652,
+    "scaled_score": 2.023472278429786
+  },
+  "well_aggregation": {
+    "repeats": [
+      1,
+      2,
+      9
+    ],
+    "mean": 4.0
+  },
+  "cosine": {
+    "profiles": [
+      [
+        3,
+        4
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        4,
+        -3
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "ab_products": [
+      18,
+      32
+    ],
+    "ab_dot": 50,
+    "ab_norms": [
+      5.0,
+      10.0
+    ],
+    "ab": 1.0,
+    "ac_products": [
+      12,
+      -12
+    ],
+    "ac": 0.0,
+    "ab_euclidean": 5.0
+  },
+  "mahalanobis": {
+    "diagonal_covariance": [
+      [
+        16.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "diagonal_points": [
+      [
+        4,
+        0
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "diagonal_ordinary": [
+      4.0,
+      2.0
+    ],
+    "diagonal_adjusted": [
+      1.0,
+      2.0
+    ],
+    "tilted_covariance": [
+      [
+        2.0,
+        1.0
+      ],
+      [
+        1.0,
+        2.0
+      ]
+    ],
+    "tilted_points": [
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        -2
+      ]
+    ],
+    "tilted_ordinary": [
+      2.8284271247461903,
+      2.8284271247461903
+    ],
+    "tilted_adjusted": [
+      1.632993161855452,
+      2.8284271247461903
+    ],
+    "tilted_whitened_lengths": [
+      1.632993161855452,
+      2.8284271247461894
+    ]
+  },
+  "heatmap": {
+    "order": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "cosines": [
+      [
+        1.0,
+        1.0,
+        0.0,
+        0.8
+      ],
+      [
+        1.0,
+        1.0,
+        0.0,
+        0.8
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -0.6
+      ],
+      [
+        0.8,
+        0.8,
+        -0.6,
+        1.0
+      ]
+    ],
+    "ab_to_d_average_distance": 0.19999999999999996,
+    "abd_to_c_average_distance": 1.2
+  },
+  "umap": {
+    "local_distance": 2,
+    "local_rho": 1,
+    "local_sigma": 1,
+    "directed_weight": 0.36787944117144233,
+    "directed_ab": 0.8,
+    "directed_ba": 0.5,
+    "fuzzy_union": 0.9
+  }
+}

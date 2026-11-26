@@ -1,0 +1,318 @@
+{
+  "inputs": {
+    "profile_file_sha256": "327b8ad2cd2e5f323b2144894ecaf0fed11976420f5e1c67a6a8aefff10b9177",
+    "profile_manifest_sha256": "8abef2f4e4ed8517ce98308ff9ac088dc5ad9e035ac7c2d4309ae6c7e8d9835c",
+    "original_shortlist_sha256": "dfcfef3eca29e2b08da844d637e59d8b9c0ebe21c7c7809dbd46b66c183dc1fe",
+    "candidate_identity_audit_sha256": "9c88c114cbe939e55b168f2ab553f623613210fe50aabb1592eb04cacfc70a9f",
+    "dataset_release": "LINCS Cell Painting v1",
+    "release_commit": "74f7a0d132e75b86aa8908689f3ce21a58a9b0f6",
+    "batch": "2016_04_01_a549_48hr_batch1"
+  },
+  "wells": {
+    "total": 870,
+    "roles": {
+      "vehicle": 360,
+      "positive_control": 360,
+      "egfr_reference": 90,
+      "stress_reference": 60
+    },
+    "physical_plates": 15,
+    "matched_dmso_wells_in_fit": 360,
+    "physical_plates_with_matched_control_fit": 15,
+    "positive_control_anchors_excluded": 360
+  },
+  "features": {
+    "source": 1781,
+    "decisions": {
+      "retained": 64,
+      "zero_mad_on_at_least_one_plate": 123,
+      "redundant_control_correlation": 655,
+      "deterministic_feature_cap": 939
+    },
+    "fit_control_only": true,
+    "mad_multiplier": 1.4826,
+    "redundancy_threshold": 0.95,
+    "retained_cap": 64,
+    "retained_features": [
+      "Cells_AreaShape_Area",
+      "Cells_AreaShape_Center_X",
+      "Cells_AreaShape_Center_Y",
+      "Cells_AreaShape_Compactness",
+      "Cells_AreaShape_Eccentricity",
+      "Cells_AreaShape_Extent",
+      "Cells_AreaShape_FormFactor",
+      "Cells_AreaShape_MaxFeretDiameter",
+      "Cells_AreaShape_MedianRadius",
+      "Cells_AreaShape_Orientation",
+      "Cells_AreaShape_Perimeter",
+      "Cells_AreaShape_Solidity",
+      "Cells_AreaShape_Zernike_0_0",
+      "Cells_AreaShape_Zernike_1_1",
+      "Cells_AreaShape_Zernike_2_0",
+      "Cells_AreaShape_Zernike_2_2",
+      "Cells_AreaShape_Zernike_3_1",
+      "Cells_AreaShape_Zernike_3_3",
+      "Cells_AreaShape_Zernike_4_0",
+      "Cells_AreaShape_Zernike_4_2",
+      "Cells_AreaShape_Zernike_4_4",
+      "Cells_AreaShape_Zernike_5_1",
+      "Cells_AreaShape_Zernike_5_3",
+      "Cells_AreaShape_Zernike_5_5",
+      "Cells_AreaShape_Zernike_6_0",
+      "Cells_AreaShape_Zernike_6_2",
+      "Cells_AreaShape_Zernike_6_4",
+      "Cells_AreaShape_Zernike_6_6",
+      "Cells_AreaShape_Zernike_7_1",
+      "Cells_AreaShape_Zernike_7_3",
+      "Cells_AreaShape_Zernike_7_5",
+      "Cells_AreaShape_Zernike_7_7",
+      "Cells_AreaShape_Zernike_8_0",
+      "Cells_AreaShape_Zernike_8_2",
+      "Cells_AreaShape_Zernike_8_4",
+      "Cells_AreaShape_Zernike_8_6",
+      "Cells_AreaShape_Zernike_8_8",
+      "Cells_AreaShape_Zernike_9_1",
+      "Cells_AreaShape_Zernike_9_3",
+      "Cells_AreaShape_Zernike_9_5",
+      "Cells_AreaShape_Zernike_9_7",
+      "Cells_AreaShape_Zernike_9_9",
+      "Cells_Correlation_Correlation_DNA_AGP",
+      "Cells_Correlation_Correlation_DNA_ER",
+      "Cells_Correlation_Correlation_DNA_Mito",
+      "Cells_Correlation_Correlation_DNA_RNA",
+      "Cells_Correlation_Correlation_ER_AGP",
+      "Cells_Correlation_Correlation_ER_RNA",
+      "Cells_Correlation_Correlation_Mito_AGP",
+      "Cells_Correlation_Correlation_Mito_ER",
+      "Cells_Correlation_Correlation_Mito_RNA",
+      "Cells_Correlation_Correlation_RNA_AGP",
+      "Cells_Correlation_Costes_DNA_AGP",
+      "Cells_Correlation_Costes_DNA_Mito",
+      "Cells_Correlation_Costes_DNA_RNA",
+      "Cells_Correlation_K_AGP_DNA",
+      "Cells_Correlation_K_AGP_ER",
+      "Cells_Correlation_K_AGP_Mito",
+      "Cells_Correlation_K_AGP_RNA",
+      "Cells_Correlation_K_DNA_AGP",
+      "Cells_Correlation_K_DNA_ER",
+      "Cells_Correlation_K_DNA_Mito",
+      "Cells_Correlation_K_DNA_RNA",
+      "Cells_Correlation_K_ER_AGP"
+    ]
+  },
+  "zca": {
+    "control_rows": 360,
+    "ridge": 0.1,
+    "min_control_eigenvalue": 0.025534597763111393,
+    "max_control_eigenvalue": 20.47328852560795
+  },
+  "profiles": {
+    "proposed_groups": 30,
+    "usable_aggregates": 30,
+    "by_role": {
+      "egfr_reference": 18,
+      "stress_reference": 12
+    },
+    "dose_values_uM": [
+      0.04,
+      0.12,
+      0.37,
+      1.11,
+      3.33,
+      10.0
+    ],
+    "minimum_wells_per_aggregate": 2,
+    "actual_wells_per_aggregate": [
+      5
+    ],
+    "actual_plates_per_aggregate": [
+      5
+    ],
+    "role_names": {
+      "egfr_reference": [
+        "afatinib",
+        "erlotinib",
+        "gefitinib"
+      ],
+      "stress_reference": [
+        "bortezomib",
+        "doxorubicin"
+      ]
+    },
+    "weak_replicate_threshold_used": null,
+    "aggregation": "Arithmetic mean of usable whitened wells with the same full key and exact dose, cell line, time and solvent",
+    "replicate_agreement": "Median pairwise cosine of all usable wells in an aggregate"
+  },
+  "scores": {
+    "query_profiles": 30,
+    "rule": "Same measured context; other full compound keys only; centroid weights other compounds equally",
+    "cosine": "Direction agreement in retained whitened feature space",
+    "covariance_aware_distance": "Euclidean distance after control-fit regularized ZCA, equivalent to distance in the inverse regularized normalized control covariance metric",
+    "stress_follow_up": {
+      "rule": "Stress reference cosine strictly higher and its covariance-aware distance strictly lower than EGFR; blank if either comparison is unavailable",
+      "scope": "Descriptive resemblance for follow-up; the comparison is not an off-target or validated stress diagnosis",
+      "profile_counts": {
+        "comparison_mixed_or_egfr_closer": 27,
+        "stress_reference_closer_on_both_measures": 3
+      }
+    },
+    "limits": "Small reference panel, dose and cell context matter, weak replicates warrant caution, and similar morphology supports a hypothesis only"
+  },
+  "selected_candidate_context": {
+    "cell_line": "A549",
+    "exposure_h": 48.0,
+    "dose_uM": 3.33,
+    "solvent": "DMSO"
+  },
+  "candidate_join": {
+    "input_rows": 20,
+    "retained_rows": 20,
+    "exact_available_full_key_hits": 0,
+    "usable_exact_context_profiles": 0,
+    "status_counts": {
+      "no_exact_identity_in_available_lincs_keys": 20
+    },
+    "source_inventory_scope": {
+      "file": "v8_candidate_identity_audit.csv",
+      "sha256": "9c88c114cbe939e55b168f2ab553f623613210fe50aabb1592eb04cacfc70a9f",
+      "shortlist": "8/revisions/r3-saved-model/data/output/egfr_20_diverse_hits.csv",
+      "shortlist_sha256": "dfcfef3eca29e2b08da844d637e59d8b9c0ebe21c7c7809dbd46b66c183dc1fe",
+      "candidate_rows": 20,
+      "exact_candidate_matches": 0,
+      "connectivity_candidate_matches": 0,
+      "plate_maps_screened": 28,
+      "nonblank_source_lot_ids": 1570,
+      "lot_ids_with_full_keys": 1542,
+      "lot_ids_with_multiple_full_keys": 252,
+      "lot_ids_without_full_keys": 28,
+      "unique_full_keys_at_available_lots": 1803,
+      "scope": "All 28 released LINCS Pilot 1 plate maps. Exact Broad lot ID or documented deprecated lot ID to available full InChIKeys in four versioned released reference sample tables and the merged author table. Connectivity-only matches are counted separately and confer no profile.",
+      "inputs": {
+        "metadata/moa/repurposing_info.tsv": "aa8d8f4e2a175ed3c6c0c97e18699f62eda7caf9fed445590f364d278e01dd2d",
+        "metadata/moa/clue/repurposing_samples_20170327.txt": "94042ea6ebabd88e221e78a3bb569e2390553bb750e9df78df9c473cb7a8d656",
+        "metadata/moa/clue/repurposing_samples_20180516.txt": "dea7f5ac23f75eb3650feb9d7fa736d7832bbf3ca1ce4a3e0066b42866aaeeb0",
+        "metadata/moa/clue/repurposing_samples_20180907.txt": "30d26fb28b2b65cf0f708ae6e1c888c1176aa8b8615e9b7150fd1f1df35cd87c",
+        "metadata/moa/clue/repurposing_samples_20200324.txt": "3324dfac93d19ceaeafbe7d9e466127709328777cb2f6c5a465740cd327088e9"
+      }
+    }
+  },
+  "cluster_heatmap_display": {
+    "heatmap_shape": [
+      30,
+      30
+    ],
+    "clustering_method": "Average linkage on full-dimension cosine distances",
+    "cluster_merge_count": 29,
+    "final_merge_cosine_distance": 1.0067758207639177,
+    "clustering_leaf_ids_in_matrix_order": [
+      "AAKJLRGGTJKAMG-UHFFFAOYSA-N@A549:48h:0.04uM:DMSO",
+      "AOJJSUZBOXZQNB-TZSSRYMLSA-N@A549:48h:0.04uM:DMSO",
+      "GXJABQQUPOEUTA-RDJZCZTQSA-N@A549:48h:0.04uM:DMSO",
+      "ULXXDDBFHOBEHA-CWDCEQMOSA-N@A549:48h:0.04uM:DMSO",
+      "XGALLCVXEZPNRQ-UHFFFAOYSA-N@A549:48h:0.04uM:DMSO",
+      "AAKJLRGGTJKAMG-UHFFFAOYSA-N@A549:48h:0.12uM:DMSO",
+      "AOJJSUZBOXZQNB-TZSSRYMLSA-N@A549:48h:0.12uM:DMSO",
+      "GXJABQQUPOEUTA-RDJZCZTQSA-N@A549:48h:0.12uM:DMSO",
+      "ULXXDDBFHOBEHA-CWDCEQMOSA-N@A549:48h:0.12uM:DMSO",
+      "XGALLCVXEZPNRQ-UHFFFAOYSA-N@A549:48h:0.12uM:DMSO",
+      "AAKJLRGGTJKAMG-UHFFFAOYSA-N@A549:48h:0.37uM:DMSO",
+      "AOJJSUZBOXZQNB-TZSSRYMLSA-N@A549:48h:0.37uM:DMSO",
+      "GXJABQQUPOEUTA-RDJZCZTQSA-N@A549:48h:0.37uM:DMSO",
+      "ULXXDDBFHOBEHA-CWDCEQMOSA-N@A549:48h:0.37uM:DMSO",
+      "XGALLCVXEZPNRQ-UHFFFAOYSA-N@A549:48h:0.37uM:DMSO",
+      "AAKJLRGGTJKAMG-UHFFFAOYSA-N@A549:48h:1.11uM:DMSO",
+      "AOJJSUZBOXZQNB-TZSSRYMLSA-N@A549:48h:1.11uM:DMSO",
+      "GXJABQQUPOEUTA-RDJZCZTQSA-N@A549:48h:1.11uM:DMSO",
+      "ULXXDDBFHOBEHA-CWDCEQMOSA-N@A549:48h:1.11uM:DMSO",
+      "XGALLCVXEZPNRQ-UHFFFAOYSA-N@A549:48h:1.11uM:DMSO",
+      "AAKJLRGGTJKAMG-UHFFFAOYSA-N@A549:48h:3.33uM:DMSO",
+      "AOJJSUZBOXZQNB-TZSSRYMLSA-N@A549:48h:3.33uM:DMSO",
+      "GXJABQQUPOEUTA-RDJZCZTQSA-N@A549:48h:3.33uM:DMSO",
+      "ULXXDDBFHOBEHA-CWDCEQMOSA-N@A549:48h:3.33uM:DMSO",
+      "XGALLCVXEZPNRQ-UHFFFAOYSA-N@A549:48h:3.33uM:DMSO",
+      "AAKJLRGGTJKAMG-UHFFFAOYSA-N@A549:48h:10uM:DMSO",
+      "AOJJSUZBOXZQNB-TZSSRYMLSA-N@A549:48h:10uM:DMSO",
+      "GXJABQQUPOEUTA-RDJZCZTQSA-N@A549:48h:10uM:DMSO",
+      "ULXXDDBFHOBEHA-CWDCEQMOSA-N@A549:48h:10uM:DMSO",
+      "XGALLCVXEZPNRQ-UHFFFAOYSA-N@A549:48h:10uM:DMSO"
+    ],
+    "clustering_dendrogram_leaf_order": [
+      "GXJABQQUPOEUTA-RDJZCZTQSA-N@A549:48h:3.33uM:DMSO",
+      "GXJABQQUPOEUTA-RDJZCZTQSA-N@A549:48h:10uM:DMSO",
+      "GXJABQQUPOEUTA-RDJZCZTQSA-N@A549:48h:1.11uM:DMSO",
+      "GXJABQQUPOEUTA-RDJZCZTQSA-N@A549:48h:0.37uM:DMSO",
+      "GXJABQQUPOEUTA-RDJZCZTQSA-N@A549:48h:0.12uM:DMSO",
+      "GXJABQQUPOEUTA-RDJZCZTQSA-N@A549:48h:0.04uM:DMSO",
+      "AOJJSUZBOXZQNB-TZSSRYMLSA-N@A549:48h:3.33uM:DMSO",
+      "AOJJSUZBOXZQNB-TZSSRYMLSA-N@A549:48h:10uM:DMSO",
+      "AOJJSUZBOXZQNB-TZSSRYMLSA-N@A549:48h:1.11uM:DMSO",
+      "AOJJSUZBOXZQNB-TZSSRYMLSA-N@A549:48h:0.37uM:DMSO",
+      "AOJJSUZBOXZQNB-TZSSRYMLSA-N@A549:48h:0.12uM:DMSO",
+      "AOJJSUZBOXZQNB-TZSSRYMLSA-N@A549:48h:0.04uM:DMSO",
+      "AAKJLRGGTJKAMG-UHFFFAOYSA-N@A549:48h:0.04uM:DMSO",
+      "XGALLCVXEZPNRQ-UHFFFAOYSA-N@A549:48h:0.12uM:DMSO",
+      "XGALLCVXEZPNRQ-UHFFFAOYSA-N@A549:48h:0.37uM:DMSO",
+      "XGALLCVXEZPNRQ-UHFFFAOYSA-N@A549:48h:1.11uM:DMSO",
+      "XGALLCVXEZPNRQ-UHFFFAOYSA-N@A549:48h:10uM:DMSO",
+      "XGALLCVXEZPNRQ-UHFFFAOYSA-N@A549:48h:3.33uM:DMSO",
+      "ULXXDDBFHOBEHA-CWDCEQMOSA-N@A549:48h:0.37uM:DMSO",
+      "ULXXDDBFHOBEHA-CWDCEQMOSA-N@A549:48h:1.11uM:DMSO",
+      "ULXXDDBFHOBEHA-CWDCEQMOSA-N@A549:48h:3.33uM:DMSO",
+      "ULXXDDBFHOBEHA-CWDCEQMOSA-N@A549:48h:10uM:DMSO",
+      "AAKJLRGGTJKAMG-UHFFFAOYSA-N@A549:48h:10uM:DMSO",
+      "AAKJLRGGTJKAMG-UHFFFAOYSA-N@A549:48h:3.33uM:DMSO",
+      "AAKJLRGGTJKAMG-UHFFFAOYSA-N@A549:48h:1.11uM:DMSO",
+      "AAKJLRGGTJKAMG-UHFFFAOYSA-N@A549:48h:0.37uM:DMSO",
+      "AAKJLRGGTJKAMG-UHFFFAOYSA-N@A549:48h:0.12uM:DMSO",
+      "ULXXDDBFHOBEHA-CWDCEQMOSA-N@A549:48h:0.12uM:DMSO",
+      "ULXXDDBFHOBEHA-CWDCEQMOSA-N@A549:48h:0.04uM:DMSO",
+      "XGALLCVXEZPNRQ-UHFFFAOYSA-N@A549:48h:0.04uM:DMSO"
+    ],
+    "umap": {
+      "algorithm": "Exact small-data UMAP, full-pair fuzzy binary cross-entropy",
+      "paper": "https://arxiv.org/abs/1802.03426",
+      "input_metric": "cosine distance",
+      "profiles": 30,
+      "k_nonself": 7,
+      "seed": 42,
+      "min_dist": 0.1,
+      "spread": 1.0,
+      "curve_a": 1.5769434603616792,
+      "curve_b": 0.8950608807930812,
+      "undirected_positive_edges": 132,
+      "connected_components": 1,
+      "evaluated_pairs": 435,
+      "mean_cross_entropy_initial": 0.7120345281291577,
+      "mean_cross_entropy_final": 0.16846622302852812,
+      "optimization_method": "L-BFGS-B with analytic full-pair gradients",
+      "optimizer_success": true,
+      "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "optimizer_iterations": 816,
+      "optimization_coordinate_bound": 50.0,
+      "coordinates_touching_bound": 0,
+      "rho_range": [
+        0.018820565222364083,
+        0.6638959404781335
+      ],
+      "sigma_range": [
+        0.01041989478720682,
+        0.646659327499923
+      ],
+      "interpretation": "Local-neighbor visualization. Axes, large gaps and visual groups have no mechanistic calibration."
+    }
+  },
+  "output_sha256": {
+    "egfr_20_hits_moa.csv": "c1df2a186ebdd863b77e818e6103a6119904f3ade63476a0fdaab8cdcd688137",
+    "well_qc.csv": "434c6de5d237574f1779fb124d63b09f1b0b3b9fd5535d3b7f31e0cf71fc7f4f",
+    "plate_qc.csv": "31ef007b228247fb7df5d197d6e4962734dbc01a3cbc21893b7fa96c0d5458db",
+    "feature_audit.csv": "53903b06467c58ca75c3fbc527af7318a8ca4ad080bda47ccaa55a5ea94676f2",
+    "profile_qc.csv": "421fe238d93fb360ac764fe074e4935576c16b1181d491151673b46d24f692e7",
+    "reference_similarity.csv": "0bcc8664b52648079dae6041791c176fc9e7598d08d8d4f7e1930d67bbd43cc9",
+    "profile_vectors.csv": "459e606bd33e6e2c28d7a1ad60e2b233fd695f8d6baa4d79467b679da6c9246b",
+    "preprocessing_fit.json": "1bc5fbcbb34d3a4c26c8f7402c300c065d72dc345498b0da79958539e9db8eb2",
+    "cosine_similarity.csv": "f48aa9dd293ac53119e0814cd9aace5bd2b385d9c143020c30066c6126381663",
+    "average_linkage.csv": "3ed6fd06b240009a29ccd5fa32e10a5737d9d5e468f0b0394b4bb9fcb499bc73",
+    "umap_coordinates.csv": "0bd10d62a1fad068a957944a33647c93f748482bd9bf61f06ce9d7e20c8da854",
+    "umap_fuzzy_graph.csv": "fe9fba9a4028c70557ed76d43608908baa8d0f86dc855fb445316f6731a543e4"
+  }
+}
