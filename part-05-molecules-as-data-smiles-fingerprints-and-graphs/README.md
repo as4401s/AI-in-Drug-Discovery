@@ -2,6 +2,9 @@
 
 Code for the fifth video of the course. The video follows one question: how does a molecule written as a text string become checked, named numbers that a model could use? The lab reads 20 deliberately chosen input rows, recovers each molecule's graph, builds identities, descriptors and fingerprints, compares fingerprints, and keeps every decision visible. It is a representation pipeline: it prepares checked, named numbers, and the lessons that follow use such numbers to train models and to study activity.
 
+Video: [AI in Drug Discovery 5: Molecules as Data with SMILES, Graphs and Fingerprints on YouTube](https://youtu.be/IQGfMh4PMd4)  
+Article: [AI in Drug Discovery 5: Molecules as Data with SMILES, Graphs and Fingerprints on Medium](https://arjun-sarkar786.medium.com/ai-in-drug-discovery-5-molecules-as-data-with-smiles-graphs-and-fingerprints-652af920c64e)
+
 The video explains what the code does and why, starting from everyday pictures (towns and roads, a spelling that reads left to right, neighborhoods that grow, a coat-check with numbered hooks) and tiny worked numbers. The line-by-line reading lives in the commented files in this folder, and the Medium article walks through the same steps in writing.
 
 ## What is in this folder
